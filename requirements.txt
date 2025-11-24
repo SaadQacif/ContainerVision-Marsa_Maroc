@@ -1,0 +1,9 @@
+Pillow
+opencv-python
+easyocr
+matplotlib
+pytesseract
+PaddleOCR
+paddlepaddle
+transformers
+ultralytics
